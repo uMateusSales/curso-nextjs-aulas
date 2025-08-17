@@ -2,7 +2,6 @@
 
 import React from "react";
 
-// Tipagem para o componente
 const IMCcalculator: React.FC = () => {
   const [peso, setPeso] = React.useState<string>("");
   const [altura, setAltura] = React.useState<string>("");
@@ -25,7 +24,6 @@ const IMCcalculator: React.FC = () => {
   };
 
   const calcularImc = () => {
-    // 1. Validação inicial: campos vazios e erro da altura
     if (!peso || !altura) {
       setMensagem("Preencha todos os campos.");
       setImc(null);
